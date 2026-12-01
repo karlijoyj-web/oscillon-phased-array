@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite it as below."
+title: "Four phased oscillons: the recoil from their radiation reverses every half wavelength of spacing"
+type: dataset
+authors:
+  - given-names: "Karli"
+    family-names: "J."
+date-released: 2026-12-01
+notes: "Simulations by the AI model Gemini 4 Neon; checks and text by Claude Opus 5.5. See the README's Who did what."
