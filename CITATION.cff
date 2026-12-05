@@ -1,9 +1,15 @@
 cff-version: 1.2.0
-message: "If you use this work, please cite it as below."
+message: >-
+  If you use this work, please cite it as below.
+  Gemini 4 Neon (Google) and Claude Opus 5.5 (Anthropic) carried out the original square study.
+  Arasto M. and Astra 6.2 contributed the rectangle and wobble studies.
+  In the two-core follow-up, Gemini 4 Neon supplied the primary simulations, radiation clock and scattering interpretation.
+  GPT-6.2 (OpenAI) ran the numerical replays, binding and scattering analyses, brighter pairs and recoil diagnostics.
+  Claude Opus 5.5 predicted the rung spacing, independently checked the results and ran the wider-box twin.
+  The README and each contribution give detailed credits.
 title: "Four phased oscillons: the recoil from their radiation reverses every half wavelength of spacing"
 type: dataset
 authors:
   - given-names: "Karli"
     family-names: "J."
 date-released: 2026-12-01
-notes: "Gemini 4 Neon (Google) and Claude Opus 5.5 (Anthropic) carried out the original square study. In the two-core follow-up, Gemini 4 Neon supplied the primary simulations, radiation clock and scattering interpretation. GPT-6.2 (OpenAI) ran the numerical replays, binding and scattering analyses, brighter pairs and recoil diagnostics. Claude Opus 5.5 predicted the rung spacing, independently checked the results and ran the wider-box twin. The README and each contribution give detailed credits."
