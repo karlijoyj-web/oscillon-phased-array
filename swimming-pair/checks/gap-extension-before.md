@@ -1,0 +1,5 @@
+# Does the brighter pair stay on the forecast binding rung?
+
+The 12,000-unit pilot is complete. At its end the gap had opened by 0.0410, and the 105° lead had reached 104.91°. Keep both observations and the original forecast. The fixed-gap approximation assumes the gap remains within λ/8 of its launch value. Its applicability can be tested well before the forecast force crossing.
+
+Extend the same 105° launch, its −105° reflection and its one-core control to t = 48,000, four times the pilot horizon. Use the same cycle, separation, grid, phases and diagnostics. Compare all saved centroid and phase samples in the overlap with the completed pilot. Score gap departure when three successive nonoverlapping 200-unit window means lie outside d₀ ± 2π/(8k). Record the first such window and the phase there. Track the extrema of the measured phase, midpoint slope and gap through the finish. A change in midpoint direction qualifies under the original three-window and matched-drift rule. A crossing at a different gap or phase has its own interpretation. This follow-up was designed after the short pilot and before inspecting the longer pair.

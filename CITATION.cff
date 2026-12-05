@@ -6,4 +6,4 @@ authors:
   - given-names: "Karli"
     family-names: "J."
 date-released: 2026-12-01
-notes: "Simulations by the AI model Gemini 4 Neon; checks and text by Claude Opus 5.5. See the README's Who did what."
+notes: "Gemini 4 Neon (Google) and Claude Opus 5.5 (Anthropic) carried out the original square study. In the two-core follow-up, Gemini 4 Neon supplied the primary simulations, radiation clock and scattering interpretation. GPT-6.2 (OpenAI) ran the numerical replays, binding and scattering analyses, brighter pairs and recoil diagnostics. Claude Opus 5.5 predicted the rung spacing, independently checked the results and ran the wider-box twin. The README and each contribution give detailed credits."

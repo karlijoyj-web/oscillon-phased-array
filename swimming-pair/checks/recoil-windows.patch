@@ -1,0 +1,44 @@
+--- a/osc2d_pair.c
++++ b/osc2d_pair.c
+@@ -445,0 +446,6 @@
++    /* Sidecar readouts of the existing outer circle. Neither feeds back into the field. */
++    DemodRing right_clock = alloc_demod(N_P, sim.R_pair);
++    DemodRing short_window = alloc_demod(N_P, sim.R_pair);
++    double right_first = -1.0, right_last = -1.0, right_w3 = w3;
++    int right_crossings = 0, blocks = 0;
++    double block_force_sum = 0.0, block_power_sum = 0.0;
+@@ -467,0 +474 @@
++    long block_samples = llround(2000.0 / (diag_ring * dt));
+@@ -487 +494,8 @@
+-            if (prev_u2 <= 0.0 && cur_u2 > 0.0) last_zc2 = t - dt * cur_u2 / (cur_u2 - prev_u2);
++            if (prev_u2 <= 0.0 && cur_u2 > 0.0) {
++                last_zc2 = t - dt * cur_u2 / (cur_u2 - prev_u2);
++                if (t >= 120.0 && t < T_start - 1.0) {
++                    if (right_crossings == 0) right_first = last_zc2;
++                    right_last = last_zc2;
++                    right_crossings++;
++                }
++            }
+@@ -503,0 +518,3 @@
++            if (right_crossings >= 10)
++                right_w3 = 3.0 * (2.0 * M_PI / ((right_last - right_first) / (right_crossings - 1)));
++            fprintf(stderr, "carrier_left=%.12g carrier_right=%.12g\n", w3/3.0, right_w3/3.0);
+@@ -514,0 +532,11 @@
++                    measure_ring(&sim, 0.0, sim.R_pair, N_P, cp, sp, &right_clock,
++                                 cos(right_w3 * t), sin(right_w3 * t));
++                    measure_ring(&sim, 0.0, sim.R_pair, N_P, cp, sp, &short_window, c3, s3);
++                    if (short_window.n_samp == block_samples || s + diag_ring > steps) {
++                        RingFlux piece = eval_demod_flux(&short_window, cp, sp);
++                        block_force_sum -= short_window.n_samp * piece.Phi_Px;
++                        block_power_sum += short_window.n_samp * piece.Phi_E;
++                        blocks++;
++                        free_demod(&short_window);
++                        short_window = alloc_demod(N_P, sim.R_pair);
++                    }
+@@ -556,0 +585,6 @@
++    RingFlux right = eval_demod_flux(&right_clock, cp, sp);
++    fprintf(stderr, "samples=%d blocks=%d F3_left=%.12g F3_right=%.12g F3_blocks=%.12g F_broad=%.12g P3_full=%.12g P3_blocks=%.12g\n",
++            n_win, blocks, -dp.Phi_Px, -right.Phi_Px, block_force_sum/n_win,
++            -sum_Pxp/n_win, dp.Phi_E, block_power_sum/n_win);
++    free_demod(&right_clock);
++    free_demod(&short_window);

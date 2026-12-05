@@ -2,6 +2,8 @@
 
 Numerical observations in a 2+1-dimensional real scalar field with a φ⁶ potential. December 2026. Not peer reviewed.
 
+**December 4 follow-up.** Two freely radiating oscillons begin to restore their separation while a change in their relative phase reverses the pair’s recoil. The update includes the six predicted directions, the binding ladder, a single-core scattering test and a brighter pair tracked against a lone-core control. [Two radiating oscillons](swimming-pair/README.md)
+
 The original square study was made by one person working with AI models, with no physicist in the loop. Twisted waves from phased sources, the rule for their modes, and recoil on an emitting antenna all have prior work. Here we measure how the spacing of four freely radiating oscillons changes the sign of their recoil. [Prior work](#prior-work)
 
 ## Setup
@@ -41,7 +43,7 @@ Every sign change comes early. Zero by zero, the 3ω₀ part crosses 0.071 to 0.
 
 - **It isn't the oscillons' frequency.** To move the zeros this far, ω₀ would have to rise by 0.0043 (fine) or 0.0048 (coarse) between where it was measured, t = 200 to 395, and the window. Fitted at the centre of one oscillon, it changes by less than 10⁻⁶.
 - **Opposite corners show the same phase.** For point sources, the torque comes only from neighbouring corners, d apart along the grid axes, and the radiated power's ±6% wobble with d only from opposite corners, √2·d apart along the diagonal. With the grid's diagonal wavenumber, the wobble's phase fits at 0.397 rad (coarse) and 0.374 (fine), close to the torque's 0.395 and 0.356. On the coarse grid that is a sharp test, because the diagonal wavenumber is 0.037 lower and moves the wobble by 1.3 rad. A wrong wavenumber would give the diagonal √2 times the phase, 0.56 and 0.50, and fixed there the power fits worse: R² 0.972 against 0.9994 (coarse), and 0.979 against 0.996 (fine).
-- **A likely reason, untested:** each oscillon scatters the 3ω₀ waves reaching it from the others, which would add the same phase at any distance.
+- **Scattering from one core.** The December 4 follow-up measures an elastic s-wave phase shift of 0.193 radians. The phase of its outgoing-to-incoming ratio is 0.385. The two-core binding phase depends on which force observable is fitted, and a common explanation for the square's power and torque offsets remains open. [Single-core measurement and binding fits](swimming-pair/README.md#the-single-core-scattering-measurement)
 
 ## The fits
 
