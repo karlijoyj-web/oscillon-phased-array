@@ -1,0 +1,270 @@
+{
+  "inphase": [
+    {
+      "name": "coarse_a80_r0_box92_det32",
+      "disk": 8.615328451959027e-06,
+      "ring": 9.107789e-06,
+      "harmonic": -1.9749863808625056e-07,
+      "fraction_of_unsigned_harmonic": -0.001159046202047723,
+      "alt_disk_400_500": 3.587531246983838e-05,
+      "alt_disk_500_600": -1.1875024836102378e-05,
+      "initial_disk_L": 8.20135341488941e-06,
+      "outer_minus_inner_phase_deg": 0.0006882385480543496,
+      "largest_ideal_directional_twist": 0.0
+    },
+    {
+      "name": "fine_a80_r0_box92_det32",
+      "disk": 8.696705082075209e-06,
+      "ring": 9.013718e-06,
+      "harmonic": -7.494516406352392e-08,
+      "fraction_of_unsigned_harmonic": -0.00046039082613119804,
+      "alt_disk_400_500": 3.63822916213039e-05,
+      "alt_disk_500_600": -1.2270509083005395e-05,
+      "initial_disk_L": 1.589748050736995e-06,
+      "outer_minus_inner_phase_deg": 0.0010554139194126058,
+      "largest_ideal_directional_twist": 0.0
+    },
+    {
+      "name": "coarse_a-80_r0_box92_det32",
+      "disk": -8.61532845245021e-06,
+      "ring": -9.107789e-06,
+      "harmonic": 1.9749993140905347e-07,
+      "fraction_of_unsigned_harmonic": 0.0011590537868631395,
+      "alt_disk_400_500": -3.5875312470517266e-05,
+      "alt_disk_500_600": 1.1875024834295265e-05,
+      "initial_disk_L": -8.201353499072682e-06,
+      "outer_minus_inner_phase_deg": 0.0006882385472024003,
+      "largest_ideal_directional_twist": 0.0
+    },
+    {
+      "name": "fine_a-80_r0_box92_det32",
+      "disk": -8.69670508334492e-06,
+      "ring": -9.013718e-06,
+      "harmonic": 7.494516409253988e-08,
+      "fraction_of_unsigned_harmonic": 0.00046039082630946955,
+      "alt_disk_400_500": -3.638229163225217e-05,
+      "alt_disk_500_600": 1.2270509095518322e-05,
+      "initial_disk_L": -1.589747909918737e-06,
+      "outer_minus_inner_phase_deg": 0.0010554139188635916,
+      "largest_ideal_directional_twist": 0.0
+    },
+    {
+      "name": "coarse_a90_r0_box92_det32",
+      "disk": 3.3449170861099573e-15,
+      "ring": 4.31304e-18,
+      "harmonic": 9.000233284345294e-17,
+      "fraction_of_unsigned_harmonic": 6.911833354965268e-13,
+      "alt_disk_400_500": 3.026434662198276e-15,
+      "alt_disk_500_600": 4.229207048060344e-15,
+      "initial_disk_L": 1.388216188595408e-14,
+      "outer_minus_inner_phase_deg": 0.0004168281666459382,
+      "largest_ideal_directional_twist": 0.0
+    },
+    {
+      "name": "fine_a90_r0_box92_det32",
+      "disk": 7.333845172572615e-15,
+      "ring": 5.469651e-18,
+      "harmonic": 1.000989655747242e-16,
+      "fraction_of_unsigned_harmonic": 7.680389359058718e-13,
+      "alt_disk_400_500": 1.3257458587327593e-14,
+      "alt_disk_500_600": 2.5463314872198288e-15,
+      "initial_disk_L": -3.521546225821656e-15,
+      "outer_minus_inner_phase_deg": 0.0007586746317164304,
+      "largest_ideal_directional_twist": 0.0
+    },
+    {
+      "name": "fine_a80_r23_box92_det32",
+      "disk": 8.925985261600106e-06,
+      "ring": 9.314211e-06,
+      "harmonic": 2.5652365704877274e-07,
+      "fraction_of_unsigned_harmonic": 0.0015705625846654022,
+      "alt_disk_400_500": 3.659112039070045e-05,
+      "alt_disk_500_600": -1.2228569157225221e-05,
+      "initial_disk_L": -3.765109851141472e-06,
+      "outer_minus_inner_phase_deg": 0.001146651300314679,
+      "largest_ideal_directional_twist": 0.0
+    },
+    {
+      "name": "fine_a90_r23_box92_det32",
+      "disk": 1.911329489024898e-07,
+      "ring": 2.052362e-07,
+      "harmonic": 2.470447473188733e-07,
+      "fraction_of_unsigned_harmonic": 0.001909105735086027,
+      "alt_disk_400_500": 2.1175860248814696e-07,
+      "alt_disk_500_600": 1.6795352984590534e-07,
+      "initial_disk_L": -2.856659843009248e-06,
+      "outer_minus_inner_phase_deg": 0.0009042352339945291,
+      "largest_ideal_directional_twist": 0.0
+    },
+    {
+      "name": "fine_a-80_r-23_box92_det32",
+      "disk": -8.925985262579878e-06,
+      "ring": -9.314211e-06,
+      "harmonic": -2.5652365702878276e-07,
+      "fraction_of_unsigned_harmonic": -0.0015705625845430138,
+      "alt_disk_400_500": -3.659112039280174e-05,
+      "alt_disk_500_600": 1.2228569151148712e-05,
+      "initial_disk_L": 3.765108844130001e-06,
+      "outer_minus_inner_phase_deg": 0.001146651300119072,
+      "largest_ideal_directional_twist": 0.0
+    },
+    {
+      "name": "fine_a80_r0_box116_det32",
+      "disk": 2.0430336482966803e-06,
+      "ring": 1.211503e-06,
+      "harmonic": 1.2661722621855928e-07,
+      "fraction_of_unsigned_harmonic": 0.0007764088389681442,
+      "alt_disk_400_500": 1.3556677984456901e-05,
+      "alt_disk_500_600": -7.550365404698279e-06,
+      "initial_disk_L": 1.589748058951751e-06,
+      "outer_minus_inner_phase_deg": 0.0012542005066040357,
+      "largest_ideal_directional_twist": 0.0
+    },
+    {
+      "name": "fine_a80_r0_box116_det38",
+      "disk": 2.981753135700208e-06,
+      "ring": 2.792429e-06,
+      "harmonic": 8.907915715658358e-08,
+      "fraction_of_unsigned_harmonic": 0.0005460640558982351,
+      "alt_disk_400_500": 6.4849157209375035e-06,
+      "alt_disk_500_600": -8.356545890086193e-07,
+      "initial_disk_L": 1.259818483549873e-07,
+      "outer_minus_inner_phase_deg": 0.0012542005066040357,
+      "largest_ideal_directional_twist": 0.0
+    }
+  ],
+  "mode_transfer": [
+    {
+      "grid": "coarse",
+      "shape": "square",
+      "shift_deg": 0,
+      "modes": {
+        "81": {
+          "opposite_fraction": 0.00031367100725818804,
+          "ideal_opposite_fraction": 0.0,
+          "pair_power_change_pct": 0.0,
+          "square_pair_fraction_of_full_power": 0.08469818999533754
+        },
+        "83": {
+          "opposite_fraction": 0.00040727078777518156,
+          "ideal_opposite_fraction": 0.0,
+          "pair_power_change_pct": 0.0,
+          "square_pair_fraction_of_full_power": 0.09345445921478443
+        }
+      },
+      "bright_pairs": 29,
+      "mean_abs_direction_fraction_error": 0.00035355307266893483,
+      "max_error": 0.0004086909658342187
+    },
+    {
+      "grid": "coarse",
+      "shape": "half",
+      "shift_deg": 0.5555555555555556,
+      "modes": {
+        "81": {
+          "opposite_fraction": 0.49180403578520215,
+          "ideal_opposite_fraction": 0.5000000000000001,
+          "pair_power_change_pct": 4.038421306568152,
+          "square_pair_fraction_of_full_power": 0.08469818999533754
+        },
+        "83": {
+          "opposite_fraction": 0.5229309678718419,
+          "ideal_opposite_fraction": 0.5193876856284084,
+          "pair_power_change_pct": -3.5199025326626,
+          "square_pair_fraction_of_full_power": 0.09345445921478443
+        }
+      },
+      "bright_pairs": 29,
+      "mean_abs_direction_fraction_error": 0.01031122901593579,
+      "max_error": 0.027669168148937884
+    },
+    {
+      "grid": "coarse",
+      "shape": "swap",
+      "shift_deg": 1.1111111111111112,
+      "modes": {
+        "81": {
+          "opposite_fraction": 0.998586455279709,
+          "ideal_opposite_fraction": 1.0,
+          "pair_power_change_pct": 0.20016283882102748,
+          "square_pair_fraction_of_full_power": 0.08469818999533754
+        },
+        "83": {
+          "opposite_fraction": 0.9960831415929857,
+          "ideal_opposite_fraction": 0.998496470583896,
+          "pair_power_change_pct": 1.7096291706891087,
+          "square_pair_fraction_of_full_power": 0.09345445921478443
+        }
+      },
+      "bright_pairs": 29,
+      "mean_abs_direction_fraction_error": 0.014515907184206069,
+      "max_error": 0.04468423039033681
+    },
+    {
+      "grid": "fine",
+      "shape": "square",
+      "shift_deg": 0,
+      "modes": {
+        "81": {
+          "opposite_fraction": 0.0002977917055047043,
+          "ideal_opposite_fraction": 0.0,
+          "pair_power_change_pct": 0.0,
+          "square_pair_fraction_of_full_power": 0.0906451980414908
+        },
+        "83": {
+          "opposite_fraction": 0.0003857944378758827,
+          "ideal_opposite_fraction": 0.0,
+          "pair_power_change_pct": 0.0,
+          "square_pair_fraction_of_full_power": 0.08731558485771071
+        }
+      },
+      "bright_pairs": 26,
+      "mean_abs_direction_fraction_error": 0.0003373773059862248,
+      "max_error": 0.00038871849054241764
+    },
+    {
+      "grid": "fine",
+      "shape": "half",
+      "shift_deg": 0.5555555555555556,
+      "modes": {
+        "81": {
+          "opposite_fraction": 0.5027199902056059,
+          "ideal_opposite_fraction": 0.5000000000000001,
+          "pair_power_change_pct": 4.186626567132601,
+          "square_pair_fraction_of_full_power": 0.0906451980414908
+        },
+        "83": {
+          "opposite_fraction": 0.5235784954441868,
+          "ideal_opposite_fraction": 0.5193876856284084,
+          "pair_power_change_pct": -3.6640293305894023,
+          "square_pair_fraction_of_full_power": 0.08731558485771071
+        }
+      },
+      "bright_pairs": 26,
+      "mean_abs_direction_fraction_error": 0.00847009846148694,
+      "max_error": 0.022944754379525006
+    },
+    {
+      "grid": "fine",
+      "shape": "swap",
+      "shift_deg": 1.1111111111111112,
+      "modes": {
+        "81": {
+          "opposite_fraction": 0.9996544677135727,
+          "ideal_opposite_fraction": 1.0,
+          "pair_power_change_pct": 0.9357294387271509,
+          "square_pair_fraction_of_full_power": 0.0906451980414908
+        },
+        "83": {
+          "opposite_fraction": 0.9955705583433893,
+          "ideal_opposite_fraction": 0.998496470583896,
+          "pair_power_change_pct": 1.0468914387438355,
+          "square_pair_fraction_of_full_power": 0.08731558485771071
+        }
+      },
+      "bright_pairs": 26,
+      "mean_abs_direction_fraction_error": 0.012667135290396881,
+      "max_error": 0.03215475844110327
+    }
+  ]
+}

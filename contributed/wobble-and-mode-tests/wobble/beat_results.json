@@ -1,0 +1,638 @@
+[
+  {
+    "grid": "coarse",
+    "box": 92,
+    "windows": [
+      {
+        "start": 400,
+        "end": 600,
+        "period": 58.4558448420527,
+        "low_angular_orders": {
+          "magnitude_ratio": 0.9988195580653247,
+          "phase_difference_deg": -0.015477705788002762,
+          "complex_relative_error": 0.0012109215409422643
+        },
+        "core_and_near_threshold": {
+          "magnitude_ratio": 1.0224482103198436,
+          "phase_difference_deg": 0.1527388067520548,
+          "complex_relative_error": 0.022609469985356224
+        },
+        "narrower_bands": {
+          "magnitude_ratio": 0.9989116718438208,
+          "phase_difference_deg": 0.4965313490514425,
+          "complex_relative_error": 0.008729470897680936
+        },
+        "high_frequency_pairs": {
+          "magnitude_ratio": 6.588963579075309e-05,
+          "phase_difference_deg": 73.3991805739511,
+          "complex_relative_error": 0.9999811771880383
+        }
+      },
+      {
+        "start": 400,
+        "end": 800,
+        "period": 60.264964637192364,
+        "low_angular_orders": {
+          "magnitude_ratio": 0.9966036773545042,
+          "phase_difference_deg": 0.05782293844906767,
+          "complex_relative_error": 0.0035426027563855034
+        },
+        "core_and_near_threshold": {
+          "magnitude_ratio": 0.995820796918594,
+          "phase_difference_deg": 0.05424074256177801,
+          "complex_relative_error": 0.004284646436027785
+        },
+        "narrower_bands": {
+          "magnitude_ratio": 0.9929794362246376,
+          "phase_difference_deg": 0.08486380977772558,
+          "complex_relative_error": 0.007174031462002454
+        },
+        "high_frequency_pairs": {
+          "magnitude_ratio": 1.421560715603162e-05,
+          "phase_difference_deg": -25.857651519041642,
+          "complex_relative_error": 0.9999872076732172
+        }
+      },
+      {
+        "start": 800,
+        "end": 1200,
+        "period": 56.522736500072625,
+        "low_angular_orders": {
+          "magnitude_ratio": 1.000293413185586,
+          "phase_difference_deg": -0.18520437349931118,
+          "complex_relative_error": 0.0032461864522517546
+        },
+        "core_and_near_threshold": {
+          "magnitude_ratio": 0.9999176322600163,
+          "phase_difference_deg": -0.17667387542495244,
+          "complex_relative_error": 0.003084512567810857
+        },
+        "narrower_bands": {
+          "magnitude_ratio": 0.9988037062797231,
+          "phase_difference_deg": -0.18567002732420068,
+          "complex_relative_error": 0.00345249658482855
+        },
+        "high_frequency_pairs": {
+          "magnitude_ratio": 3.9627795718407626e-05,
+          "phase_difference_deg": -37.77954060560631,
+          "complex_relative_error": 0.9999686795223683
+        }
+      },
+      {
+        "start": 400,
+        "end": 1200,
+        "period": 58.47997084857772,
+        "low_angular_orders": {
+          "magnitude_ratio": 1.0009143578238804,
+          "phase_difference_deg": -0.29530493600713864,
+          "complex_relative_error": 0.005236835323782253
+        },
+        "core_and_near_threshold": {
+          "magnitude_ratio": 1.0009515896042918,
+          "phase_difference_deg": -0.263164327515768,
+          "complex_relative_error": 0.004692758390911106
+        },
+        "narrower_bands": {
+          "magnitude_ratio": 1.0008254708898117,
+          "phase_difference_deg": -0.2667839913198505,
+          "complex_relative_error": 0.0047307513210745385
+        },
+        "high_frequency_pairs": {
+          "magnitude_ratio": 1.756346145671371e-05,
+          "phase_difference_deg": 3.531574722670499,
+          "complex_relative_error": 0.9999824698920706
+        }
+      }
+    ]
+  },
+  {
+    "grid": "fine",
+    "box": 92,
+    "windows": [
+      {
+        "start": 400,
+        "end": 600,
+        "period": 58.47315052851658,
+        "low_angular_orders": {
+          "magnitude_ratio": 0.9966721079241768,
+          "phase_difference_deg": -0.25513162347118656,
+          "complex_relative_error": 0.005553111582551082
+        },
+        "core_and_near_threshold": {
+          "magnitude_ratio": 1.0205528554514793,
+          "phase_difference_deg": -0.07243308344338935,
+          "complex_relative_error": 0.0205924963368959
+        },
+        "narrower_bands": {
+          "magnitude_ratio": 0.996174103498037,
+          "phase_difference_deg": 0.285225138906537,
+          "complex_relative_error": 0.00627090724486188
+        },
+        "high_frequency_pairs": {
+          "magnitude_ratio": 6.787372158821677e-05,
+          "phase_difference_deg": 80.4278643422453,
+          "complex_relative_error": 0.9999887155720079
+        }
+      },
+      {
+        "start": 400,
+        "end": 800,
+        "period": 60.29130578931745,
+        "low_angular_orders": {
+          "magnitude_ratio": 0.9962527246977043,
+          "phase_difference_deg": 0.01408585581499229,
+          "complex_relative_error": 0.0037553009541042384
+        },
+        "core_and_near_threshold": {
+          "magnitude_ratio": 0.9954549106470165,
+          "phase_difference_deg": 0.009595043048706392,
+          "complex_relative_error": 0.00454815944299624
+        },
+        "narrower_bands": {
+          "magnitude_ratio": 0.9925715692699097,
+          "phase_difference_deg": 0.04004419254539234,
+          "complex_relative_error": 0.007460993229633617
+        },
+        "high_frequency_pairs": {
+          "magnitude_ratio": 8.602212675102762e-06,
+          "phase_difference_deg": -35.13383694096716,
+          "complex_relative_error": 0.9999929650367385
+        }
+      },
+      {
+        "start": 800,
+        "end": 1200,
+        "period": 56.5411773790634,
+        "low_angular_orders": {
+          "magnitude_ratio": 1.0023849285839836,
+          "phase_difference_deg": -0.2414206982629499,
+          "complex_relative_error": 0.00484608174930749
+        },
+        "core_and_near_threshold": {
+          "magnitude_ratio": 1.0019993435290309,
+          "phase_difference_deg": -0.23201163616947054,
+          "complex_relative_error": 0.0045196801663532245
+        },
+        "narrower_bands": {
+          "magnitude_ratio": 1.0008552848185153,
+          "phase_difference_deg": -0.2399502572051787,
+          "complex_relative_error": 0.00427611715977519
+        },
+        "high_frequency_pairs": {
+          "magnitude_ratio": 3.704304253999395e-05,
+          "phase_difference_deg": -46.71659667186473,
+          "complex_relative_error": 0.9999746033753398
+        }
+      },
+      {
+        "start": 400,
+        "end": 1200,
+        "period": 58.51088518970472,
+        "low_angular_orders": {
+          "magnitude_ratio": 1.0020424814665891,
+          "phase_difference_deg": -0.3193688801122687,
+          "complex_relative_error": 0.005941802309479727
+        },
+        "core_and_near_threshold": {
+          "magnitude_ratio": 1.0020744245577198,
+          "phase_difference_deg": -0.28673903905517484,
+          "complex_relative_error": 0.0054222286540288045
+        },
+        "narrower_bands": {
+          "magnitude_ratio": 1.0019503289220715,
+          "phase_difference_deg": -0.29051102023633546,
+          "complex_relative_error": 0.005437146196332548
+        },
+        "high_frequency_pairs": {
+          "magnitude_ratio": 1.3419503737146149e-05,
+          "phase_difference_deg": -4.161077382750171,
+          "complex_relative_error": 0.9999866158705509
+        }
+      }
+    ]
+  },
+  {
+    "grid": "coarse",
+    "box": 116,
+    "windows": [
+      {
+        "start": 400,
+        "end": 600,
+        "period": 58.761824635782936,
+        "low_angular_orders": {
+          "magnitude_ratio": 0.9872987935519821,
+          "phase_difference_deg": -0.0501804301545936,
+          "complex_relative_error": 0.01273098395307665
+        },
+        "core_and_near_threshold": {
+          "magnitude_ratio": 1.0319186171185877,
+          "phase_difference_deg": 1.4440124545195046,
+          "complex_relative_error": 0.0409171991710951
+        },
+        "narrower_bands": {
+          "magnitude_ratio": 0.9981195442686365,
+          "phase_difference_deg": 2.720479967871402,
+          "complex_relative_error": 0.047469473294527754
+        },
+        "high_frequency_pairs": {
+          "magnitude_ratio": 0.00015699929086229639,
+          "phase_difference_deg": 83.49113948586661,
+          "complex_relative_error": 0.9999822152190592
+        }
+      },
+      {
+        "start": 400,
+        "end": 800,
+        "period": 63.69563965531275,
+        "low_angular_orders": {
+          "magnitude_ratio": 1.0005335774748987,
+          "phase_difference_deg": -0.20955441441819694,
+          "complex_relative_error": 0.0036970945723160636
+        },
+        "core_and_near_threshold": {
+          "magnitude_ratio": 1.0102364573501166,
+          "phase_difference_deg": -0.9291215371254473,
+          "complex_relative_error": 0.019246745011352685
+        },
+        "narrower_bands": {
+          "magnitude_ratio": 1.0068700133115602,
+          "phase_difference_deg": -0.7713420375348782,
+          "complex_relative_error": 0.015155105211943265
+        },
+        "high_frequency_pairs": {
+          "magnitude_ratio": 3.154998428218343e-05,
+          "phase_difference_deg": -20.78459489066591,
+          "complex_relative_error": 0.999970503316027
+        }
+      },
+      {
+        "start": 800,
+        "end": 1200,
+        "period": 58.26689934385164,
+        "low_angular_orders": {
+          "magnitude_ratio": 0.9990337285758485,
+          "phase_difference_deg": -0.28932187954566335,
+          "complex_relative_error": 0.005138836809904297
+        },
+        "core_and_near_threshold": {
+          "magnitude_ratio": 0.9991106067942952,
+          "phase_difference_deg": -0.28995429477860546,
+          "complex_relative_error": 0.005135994413127912
+        },
+        "narrower_bands": {
+          "magnitude_ratio": 0.998134833895497,
+          "phase_difference_deg": -0.3208834470211821,
+          "complex_relative_error": 0.005897928056877395
+        },
+        "high_frequency_pairs": {
+          "magnitude_ratio": 2.193290243985394e-05,
+          "phase_difference_deg": -11.214068423430808,
+          "complex_relative_error": 0.9999784858620574
+        }
+      },
+      {
+        "start": 400,
+        "end": 1200,
+        "period": 62.74395118880175,
+        "low_angular_orders": {
+          "magnitude_ratio": 1.0000594811505512,
+          "phase_difference_deg": -0.06930542433874463,
+          "complex_relative_error": 0.0012111052784665813
+        },
+        "core_and_near_threshold": {
+          "magnitude_ratio": 1.0003350344169677,
+          "phase_difference_deg": -0.12946089388994275,
+          "complex_relative_error": 0.002284596642465623
+        },
+        "narrower_bands": {
+          "magnitude_ratio": 0.9996442216599828,
+          "phase_difference_deg": -0.13436529616121282,
+          "complex_relative_error": 0.0023715378915066467
+        },
+        "high_frequency_pairs": {
+          "magnitude_ratio": 2.201803687260992e-05,
+          "phase_difference_deg": -9.517323801678764,
+          "complex_relative_error": 0.9999782850336522
+        }
+      }
+    ]
+  },
+  {
+    "grid": "fine",
+    "box": 116,
+    "windows": [
+      {
+        "start": 400,
+        "end": 600,
+        "period": 58.75256427686514,
+        "low_angular_orders": {
+          "magnitude_ratio": 0.984439489524438,
+          "phase_difference_deg": -0.7100863594916281,
+          "complex_relative_error": 0.019832612870848584
+        },
+        "core_and_near_threshold": {
+          "magnitude_ratio": 1.0294893344645204,
+          "phase_difference_deg": 0.8291354380467203,
+          "complex_relative_error": 0.03294247339852327
+        },
+        "narrower_bands": {
+          "magnitude_ratio": 0.9944748494229192,
+          "phase_difference_deg": 2.1563725136899663,
+          "complex_relative_error": 0.03793400016211936
+        },
+        "high_frequency_pairs": {
+          "magnitude_ratio": 0.00016399888155077498,
+          "phase_difference_deg": 86.93061214068076,
+          "complex_relative_error": 0.9999912320393315
+        }
+      },
+      {
+        "start": 400,
+        "end": 800,
+        "period": 63.738359008848526,
+        "low_angular_orders": {
+          "magnitude_ratio": 1.0011292567088663,
+          "phase_difference_deg": -0.3077451778885164,
+          "complex_relative_error": 0.005491553555986837
+        },
+        "core_and_near_threshold": {
+          "magnitude_ratio": 1.0110930141553676,
+          "phase_difference_deg": -1.0360974102859746,
+          "complex_relative_error": 0.021299755403627097
+        },
+        "narrower_bands": {
+          "magnitude_ratio": 1.007660172708482,
+          "phase_difference_deg": -0.8700994271267224,
+          "complex_relative_error": 0.017060421409284692
+        },
+        "high_frequency_pairs": {
+          "magnitude_ratio": 2.0363191728736492e-05,
+          "phase_difference_deg": -25.07392043638628,
+          "complex_relative_error": 0.9999815558362489
+        }
+      },
+      {
+        "start": 800,
+        "end": 1200,
+        "period": 58.29810325889705,
+        "low_angular_orders": {
+          "magnitude_ratio": 0.9995857834294745,
+          "phase_difference_deg": -0.3204111269241432,
+          "complex_relative_error": 0.005606386240705972
+        },
+        "core_and_near_threshold": {
+          "magnitude_ratio": 0.9996739905412134,
+          "phase_difference_deg": -0.31975773523173645,
+          "complex_relative_error": 0.005589423806923003
+        },
+        "narrower_bands": {
+          "magnitude_ratio": 0.9986682145440662,
+          "phase_difference_deg": -0.3518503497463136,
+          "complex_relative_error": 0.006279692817745494
+        },
+        "high_frequency_pairs": {
+          "magnitude_ratio": 2.038129282665186e-05,
+          "phase_difference_deg": -15.350392361972574,
+          "complex_relative_error": 0.9999803458250484
+        }
+      },
+      {
+        "start": 400,
+        "end": 1200,
+        "period": 62.772174829915855,
+        "low_angular_orders": {
+          "magnitude_ratio": 1.0000288970273266,
+          "phase_difference_deg": -0.0576984813114035,
+          "complex_relative_error": 0.0010074574934631543
+        },
+        "core_and_near_threshold": {
+          "magnitude_ratio": 1.0003044413897624,
+          "phase_difference_deg": -0.11810659126751302,
+          "complex_relative_error": 0.0020840191707794404
+        },
+        "narrower_bands": {
+          "magnitude_ratio": 0.9995970119692748,
+          "phase_difference_deg": -0.1236292337277988,
+          "complex_relative_error": 0.0021946186554141654
+        },
+        "high_frequency_pairs": {
+          "magnitude_ratio": 2.034847637596707e-05,
+          "phase_difference_deg": -15.03204733635381,
+          "complex_relative_error": 0.9999803478439043
+        }
+      }
+    ]
+  },
+  {
+    "grid": "coarse",
+    "box": 140,
+    "windows": [
+      {
+        "start": 400,
+        "end": 600,
+        "period": 60.56852610067168,
+        "low_angular_orders": {
+          "magnitude_ratio": 0.9849405902468916,
+          "phase_difference_deg": 0.05995239972367282,
+          "complex_relative_error": 0.015095171980876742
+        },
+        "core_and_near_threshold": {
+          "magnitude_ratio": 1.006930700566268,
+          "phase_difference_deg": 0.5018860506596405,
+          "complex_relative_error": 0.011193563825857305
+        },
+        "narrower_bands": {
+          "magnitude_ratio": 0.9677567354506951,
+          "phase_difference_deg": 1.0605315974416565,
+          "complex_relative_error": 0.037029491588202554
+        },
+        "high_frequency_pairs": {
+          "magnitude_ratio": 9.122873922444633e-05,
+          "phase_difference_deg": 100.04514210938646,
+          "complex_relative_error": 1.000015916519248
+        }
+      },
+      {
+        "start": 400,
+        "end": 800,
+        "period": 60.8164922926862,
+        "low_angular_orders": {
+          "magnitude_ratio": 0.9972182517169332,
+          "phase_difference_deg": -0.00932814683248853,
+          "complex_relative_error": 0.0027864952638941803
+        },
+        "core_and_near_threshold": {
+          "magnitude_ratio": 0.9996114641955907,
+          "phase_difference_deg": -0.2454222900632353,
+          "complex_relative_error": 0.004300180263974783
+        },
+        "narrower_bands": {
+          "magnitude_ratio": 0.9968737368262448,
+          "phase_difference_deg": -0.2984387401229095,
+          "complex_relative_error": 0.00606791561327467
+        },
+        "high_frequency_pairs": {
+          "magnitude_ratio": 2.485955983211518e-05,
+          "phase_difference_deg": -32.286852084532974,
+          "complex_relative_error": 0.9999789842033194
+        }
+      },
+      {
+        "start": 800,
+        "end": 1200,
+        "period": 60.65613214695445,
+        "low_angular_orders": {
+          "magnitude_ratio": 0.998873057443293,
+          "phase_difference_deg": -0.24155096351475477,
+          "complex_relative_error": 0.0043615841071630735
+        },
+        "core_and_near_threshold": {
+          "magnitude_ratio": 0.9988349756714365,
+          "phase_difference_deg": -0.25644784059489106,
+          "complex_relative_error": 0.004622469509064686
+        },
+        "narrower_bands": {
+          "magnitude_ratio": 0.9946681609093975,
+          "phase_difference_deg": -0.27391337425961815,
+          "complex_relative_error": 0.00715273408156566
+        },
+        "high_frequency_pairs": {
+          "magnitude_ratio": 1.6845213007827216e-05,
+          "phase_difference_deg": 116.9061707854027,
+          "complex_relative_error": 1.0000076230897643
+        }
+      },
+      {
+        "start": 400,
+        "end": 1200,
+        "period": 58.83727032688768,
+        "low_angular_orders": {
+          "magnitude_ratio": 0.9994135458148697,
+          "phase_difference_deg": -0.19227657489541425,
+          "complex_relative_error": 0.0034057458959575026
+        },
+        "core_and_near_threshold": {
+          "magnitude_ratio": 1.000587449908454,
+          "phase_difference_deg": -0.2242794033009209,
+          "complex_relative_error": 0.00395938332496507
+        },
+        "narrower_bands": {
+          "magnitude_ratio": 1.0002462329282689,
+          "phase_difference_deg": -0.23831732605612588,
+          "complex_relative_error": 0.004167212154367667
+        },
+        "high_frequency_pairs": {
+          "magnitude_ratio": 1.2036495606578136e-05,
+          "phase_difference_deg": -29.573165110893864,
+          "complex_relative_error": 0.999989531562356
+        }
+      }
+    ]
+  },
+  {
+    "grid": "fine",
+    "box": 140,
+    "windows": [
+      {
+        "start": 400,
+        "end": 600,
+        "period": 60.58515142429228,
+        "low_angular_orders": {
+          "magnitude_ratio": 0.9844878748800783,
+          "phase_difference_deg": -0.3989040065877287,
+          "complex_relative_error": 0.016980753644891215
+        },
+        "core_and_near_threshold": {
+          "magnitude_ratio": 1.0069426656127116,
+          "phase_difference_deg": 0.061296593383757945,
+          "complex_relative_error": 0.007025174902107822
+        },
+        "narrower_bands": {
+          "magnitude_ratio": 0.9663441713757412,
+          "phase_difference_deg": 0.6478278936596843,
+          "complex_relative_error": 0.03544365935399824
+        },
+        "high_frequency_pairs": {
+          "magnitude_ratio": 0.00010663388670677145,
+          "phase_difference_deg": 100.52425980029847,
+          "complex_relative_error": 1.0000194823704185
+        }
+      },
+      {
+        "start": 400,
+        "end": 800,
+        "period": 60.84713805061869,
+        "low_angular_orders": {
+          "magnitude_ratio": 0.9967970363604084,
+          "phase_difference_deg": -0.06919412087946031,
+          "complex_relative_error": 0.003422390952826828
+        },
+        "core_and_near_threshold": {
+          "magnitude_ratio": 0.9993476794374168,
+          "phase_difference_deg": -0.30812058110635826,
+          "complex_relative_error": 0.005415389658025464
+        },
+        "narrower_bands": {
+          "magnitude_ratio": 0.9965806906444549,
+          "phase_difference_deg": -0.36138910429636817,
+          "complex_relative_error": 0.007165136594032774
+        },
+        "high_frequency_pairs": {
+          "magnitude_ratio": 1.919272653419108e-05,
+          "phase_difference_deg": -20.84170927579968,
+          "complex_relative_error": 0.9999820631359229
+        }
+      },
+      {
+        "start": 800,
+        "end": 1200,
+        "period": 60.67760207737058,
+        "low_angular_orders": {
+          "magnitude_ratio": 0.999880787365552,
+          "phase_difference_deg": -0.3692543179724304,
+          "complex_relative_error": 0.0064454108740079055
+        },
+        "core_and_near_threshold": {
+          "magnitude_ratio": 0.9998355553272429,
+          "phase_difference_deg": -0.38316780600932127,
+          "complex_relative_error": 0.006688999141705503
+        },
+        "narrower_bands": {
+          "magnitude_ratio": 0.9956203510382438,
+          "phase_difference_deg": -0.4011513191804304,
+          "complex_relative_error": 0.008245374264852908
+        },
+        "high_frequency_pairs": {
+          "magnitude_ratio": 2.140335122327675e-05,
+          "phase_difference_deg": 129.1280132093188,
+          "complex_relative_error": 1.000013506833039
+        }
+      },
+      {
+        "start": 400,
+        "end": 1200,
+        "period": 58.865597545065114,
+        "low_angular_orders": {
+          "magnitude_ratio": 0.9997734576744602,
+          "phase_difference_deg": -0.20600523086855257,
+          "complex_relative_error": 0.003602191030363136
+        },
+        "core_and_near_threshold": {
+          "magnitude_ratio": 1.0010084730646702,
+          "phase_difference_deg": -0.2375268283999607,
+          "complex_relative_error": 0.004268551692901921
+        },
+        "narrower_bands": {
+          "magnitude_ratio": 1.0006706198311204,
+          "phase_difference_deg": -0.2517091516867796,
+          "complex_relative_error": 0.004445496597349754
+        },
+        "high_frequency_pairs": {
+          "magnitude_ratio": 8.973646680072727e-06,
+          "phase_difference_deg": -24.398564374064744,
+          "complex_relative_error": 0.9999918277605782
+        }
+      }
+    ]
+  }
+]

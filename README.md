@@ -2,7 +2,7 @@
 
 Numerical observations in a 2+1-dimensional real scalar field with a φ⁶ potential. December 2026. Not peer reviewed.
 
-Made by one person working with AI models, with no physicist in the loop. Twisted waves from phased sources, and the rule for which modes they emit, are long published (see [Prior work](#prior-work)). We did not find in print a measurement of the recoil on the emitters, or oscillons used as the emitters.
+The original square study was made by one person working with AI models, with no physicist in the loop. Twisted waves from phased sources, the rule for their modes, and recoil on an emitting antenna all have prior work. Here we measure how the spacing of four freely radiating oscillons changes the sign of their recoil. [Prior work](#prior-work)
 
 ## Setup
 
@@ -70,7 +70,8 @@ Each source was checked by opening it. The pages opened are listed in the notes.
 - **Torque on a target has been measured,** including from a ring of loudspeakers with stepped phases (Skeldon et al., New J. Phys. 10, 013018, 2008; Volke-Sepúlveda et al., Phys. Rev. Lett. 100, 024302, 2008; Anhäuser et al., Phys. Rev. Lett. 109, 034301, 2012). Torque over power equals l/ω (Demore et al., Phys. Rev. Lett. 108, 194301, 2012).
 - **The mode rule is published.** N sources on a ring with phase step 2πl/N emit only orders n = l + mN, with N = 4 worked out (Wang, Szekerczes & Afanasev, J. Phys. Commun. 6, 025005, 2022).
 - **The kd·J₁(kd) law follows from these in a few lines,** so we give it as a derivation, not a discovery. Graf's addition theorem (DLMF §10.23) splits the four sources' field into J_n(kR) modes, only n ≡ −1 (mod 4) survive, and each carries n/ω of angular momentum per unit energy. We did not find the closed form in print. Two possible sources were seen only as catalogue records: Davies on the phase modes of circular arrays (Proc. IEE 112, 2041, 1965) and Ding et al. on circular arrays (IEEE Trans. Wireless Commun. 25, 4936, 2026).
-- **Not found:** a measurement or calculation of the recoil on an emitting array, or oscillons, or any self-sustained radiating lumps, as the emitters. The nearest are rotating soliton clusters bound by a staircase phase (Desyatnikov & Kivshar, Phys. Rev. Lett. 88, 053901, 2002), which interact by overlapping, not by radiation. A search that finds nothing is not evidence that nothing exists.
+- **Recoil on an emitter has been measured.** Chute reported a 14 MHz antenna made of two perpendicular loops driven a quarter-cycle apart. A calibrated steel suspension registered 36.5 dyne·cm of torque on the transmitter. The measured radiated power gave a prediction of 46.2 dyne·cm. [Chute (1967), p. 586](https://citeseerx.ist.psu.edu/document?doi=fee233aa4bd845e230c87e8fe6c8a03a2fcea508&repid=rep1&type=pdf#page=2)
+- **Oscillons as emitters.** Our search found no earlier report of spacing-controlled recoil reversal in an array of freely radiating oscillons. The rotating soliton clusters studied by Desyatnikov & Kivshar (Phys. Rev. Lett. 88, 053901, 2002) interact through overlap.
 
 ## Limits
 
@@ -99,3 +100,44 @@ Model names are taken from the runtime stamp on each session.
 ## Licence
 
 The code (`.c`, `.py` and `.sh` files) is under the MIT License. The text, figure, film and data are under CC BY 4.0. See `LICENSE.md`.
+
+## Added Dec 4, 2026: the same four oscillons on one circle, as a rectangle
+
+Arasto M., working with Astra 6.2, kept all four oscillons on one circle and slid two corners clockwise and two counterclockwise by the same angle ε, so the square of side 25.30 becomes a rectangle. Every corner stays 25.30/√2 = 17.890 from the centre, with this package's profile, quarter-period phase steps, box, absorber, detector circle and two grids. Each shape was released and evolved freely to t = 600 and read over 400 ≤ t ≤ 600, as in the sweep above.
+
+The idea comes from this page's point-source reading: the torque comes from neighbouring corners, and the 3ω₀ power from opposite ones. For a rectangle with sides a and b, the torque goes as b·J₁(ka) + a·J₁(kb), and the power is set by the diagonal √(a² + b²). Every rectangle drawn in a circle has the circle's diameter as its diagonal, so sliding the corners changes the sides while holding the ideal power fixed. A shift of 1.5° changes each side by about half a wavelength. The expected signs (positive, negative and positive at 0°, 1.5° and 3°), limits on the torque's size and a 5% limit on the 3ω₀ power were written in the archive's `prediction.txt` before any rectangle was evolved. All of them held on both grids.
+
+| Shift ε | Sides | τ_net × 10⁵, fine | τ_net × 10⁵, coarse | 3ω₀ power vs square, fine | All-frequency power vs square, fine |
+|---|---|---|---|---|---|
+| 0° | 25.30 × 25.30 | +2.1296 | +1.9192 | 100% | 100% |
+| 0.75° | 24.97 × 25.63 | −0.3393 | −0.2873 | 100.57% | not measured |
+| 1.5° | 24.63 × 25.95 | −2.5935 | −2.4655 | 99.93% | 98.02% |
+| 3° | 23.94 × 26.59 | +1.9338 | +2.0909 | 99.83% | 94.54% |
+
+- **The 3ω₀ part reverses with it.** On the fine grid, −ΣΦ_L(m) is +2.3571, −2.2984 and +2.1176 (× 10⁻⁵) at 0°, 1.5° and 3°. At 0.75° it falls to 3.2% of the square's value (1.2% on the coarse grid).
+- **The third-harmonic power barely moves.** Across the tested shifts its largest change was 0.57% on the fine grid and 0.80% on the coarse grid. Counting every frequency, 1.98% less power crossed the circle at 1.5° on the fine grid (1.92% on the coarse grid), and 5.46% less at 3° on the fine grid. That broadband difference depends on the averaging window. Its two halves give about −0.4% and −3.6% at 1.5°.
+- **Turning the whole layout doesn't undo it.** Rotated 45° against the fine grid, the square gives +1.9660 and the 1.5° rectangle −2.4286.
+- **Their solver reproduces the square.** Across both grids the square's disk torque, third-harmonic torque and third-harmonic power agree with the published d = 25.30 rows of `sweep_summary.csv` to within 0.0022%.
+- **Limits.** One profile, one radius, four shapes and t ≤ 600. The sizes differ between grids while the signs agree. The exact zero crossing and the continuum torque are open.
+
+Arasto M. and Astra 6.2 identified Chute's direct measurement on the transmitting antenna, now cited under [Prior work](#prior-work). They also identified Mitri's calculation of spacing-dependent acoustic torque reversals on two cylinders illuminated by an incident sound wave. The four oscillons here radiate from their own initial excitation. [Mitri (2017)](https://doi.org/10.1063/1.4980009)
+
+## Added Dec 4, 2026: what the slow wobble is made of, a mode called in advance, and a control that failed
+
+Arasto M., working with Astra 6.2, sent a second archive the same night, with 21 new evolutions in three parts.
+
+**The slow wobble.** [The fits](#the-fits) leaves a slow oscillation in the broadband torque, with a period of about 58, unexplained. At d = 24.80, where it is largest, they ran to t = 1,200 in boxes of side 92, 116 and 140 on both grids, and saved the field's lowest angular modes (m = 1, 3, 5 and 7) on the detector circle. Torque is a product of the field and its radial gradient, so two frequencies can make a torque at their difference. Keeping only the products between the 1.64–1.755 band containing the oscillons' frequency (1.702) and the 1.755–1.90 band straddling the mass threshold (1.8) rebuilt the slow torque with no fitted amplitude, phase or time shift. Over 550 ≤ t ≤ 1,050 across the six runs, the correlations are 0.9982 to 0.9997 and the relative RMS errors 2.3% to 6.1%. In the original fine-grid box over 400 ≤ t ≤ 600, the strongest near-threshold dipole peak sits near 1.808, and 2π/(1.808 − 1.702) ≈ 59. The archive says plainly that the bands and this reading were chosen after seeing the data. The wobble's size also changes with the box (6.20, 2.38 and 3.56 × 10⁻⁵ for sides 92, 116 and 140 on the fine grid, 400 ≤ t ≤ 600), so whether it belongs to the square, or to startup radiation and the boundary, is still open.
+
+**A mode called in advance.** Sliding the corners by ε multiplies each allowed mode m by cos(mε) and gives its forbidden mirror partner sin(mε), so a pair's power divides as cos²(mε) and sin²(mε). The square's strongest channel on the fine grid is m = −81. Before running, they called that ε = 90°/81 would move the |81| pair almost entirely into +81 and that ε = 45°/81 would split it evenly, with the |83| pair as a second call. Every call held.
+
+| ε | +81 share, fine | +81 share, coarse | −83 share, fine |
+|---|---|---|---|
+| 0 (square) | 0.030% | 0.031% | 0.039% |
+| 45°/81 = 0.556° | 50.272% | 49.180% | 52.358% |
+| 90°/81 = 1.111° | 99.965% | 99.859% | 99.557% |
+
+Each share is of that ±m pair's 3ω₀ power. The |81| pair carries 9.06% of the square's 3ω₀ power on the fine grid, and its total changed by +0.94% (fine) and +0.20% (coarse) at the full switch. The rule itself is known for ideal sources (Wang, Szekerczes & Afanasev, in [Prior work](#prior-work)). These runs test it on radiating oscillons.
+
+**A control that failed.** Four oscillons pulsing in step, on two diameters (28 and 43) crossing at 80°, have no line of reflection, and four independent point sources would give no net angular momentum. The measured broadband torque reversed in the mirror image. On the fine grid it dropped from +8.70 to +2.04 × 10⁻⁶ when the box was enlarged, and the two halves of the window had opposite signs. Rotating the 80° layout by 23° in the original box left its broadband torque positive (+8.93 × 10⁻⁶). Its third-harmonic torque changed sign, from −7.49 × 10⁻⁸ to +2.57 × 10⁻⁷. The rotated, reflection-symmetric 90° control gave a comparable +2.47 × 10⁻⁷ at that harmonic. The test failed the criteria in the archive's `prediction.txt` for a sustained recoil.
+
+**The archives.** Both are included unchanged in `contributed/fixed-radius-study/` and `contributed/wobble-and-mode-tests/`, with their scripts, runs, results and `SHA256SUMS`, and every file matches its sum. They are copyright Arasto M., under the same terms as this package. Each `README.txt` gives the commands that remeasure and rerun it. Claude Opus 5.5 recomputed the rectangle torques, the 45° rotations, both power comparisons, the mode shares and the in-step controls above from the archived traces and spectra with its own script, and they match to the digits shown. A second check reran the contributed analysis scripts on the archived detector data and reproduced the reported wobble periods, amplitudes and all six waveform fits to the precision quoted here.

@@ -1,0 +1,19 @@
+Boundary check on the published unexplained slow oscillation, 1 December 2026.
+
+Choose the quarter-stepped square with side 24.80, where the authors report
+their largest broadband residual. Hold the profiles, phase order, detector
+radius 32, absorbing-layer thickness 10 and numerical scheme fixed. Increase
+the box side from 92 to 116 and 140, on both published meshes. Release each
+to T=1200. The published harmonic extraction still covers 400 to approximately
+600. Record total angular-momentum flux and the first four odd spatial Fourier
+components of the field and radial gradient around the same circle at 0.20
+time intervals over 400 to 1200.
+
+If the approximately 58-time-unit signal belongs only to the four sources,
+its period should persist as the boundary moves. If it changes on both grids
+when only the box size changes, the measured period is sensitive to the
+numerical domain. Estimate the dominant long period from 35 to 100 units
+in 400–800 and 800–1200, and check the original 400–600 interval. Compare
+frequency, amplitude and cycle repeatability as well as the original harmonic
+torque. Look for a slow component in the low angular modes. Distinguish
+box sensitivity from identifying a particular reflected wave or beat.

@@ -1,0 +1,16 @@
+Follow-up after viewing the original-box runs and the 116-unit coarse run.
+The four lowest odd angular orders nearly reconstruct the slow flux component.
+Now ask which time frequencies mix in these modes. A torque is bilinear in
+the field and its radial gradient, so two frequencies can contribute at their
+difference. This is a post hoc diagnostic. The 140-unit results have not yet
+been inspected.
+
+At the low-frequency torque peak measured independently in each window, add
+only spectral products in which one absolute angular frequency is 1.64–1.755
+and the other is 1.755–1.90 (simulation units). Compare that complex sum to
+the full slow Fourier component. A narrower check uses 1.66–1.74 and 1.78–1.85.
+The measured oscillon frequency is approximately 1.702 and the mass threshold
+is 1.8. Finite windows broaden adjacent frequencies across that threshold.
+Evaluate both meshes and all three boxes. Treat the actual production of each
+component, boundary reflections, and the infinite-domain limit as open unless
+separate evidence identifies them.

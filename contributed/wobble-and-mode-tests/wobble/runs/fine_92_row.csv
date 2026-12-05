@@ -1,0 +1,2 @@
+tag,d,dx,dt,mode,N,w0_live,T0_live,k3_cont,E0_bub,E1_bub,drift_c0,tau_early,negPhi_early,tau_late_ols,tau_late_net,negPhi_late,negSumPhi_m,recoil_pos_m,recoil_neg_m,net_hand,m1_L_share,m1_asym,c4_frac,P_E_tot
+ROW,24.80,0.16,0.025,chiral,575,1.701893,3.691880,4.777862,259.730783,259.6632,0.0103,-1.823917e-05,-1.101981e-05,-2.361145e-05,-2.448787e-05,-2.418666e-05,-2.273598e-05,-8.662140e-05,+6.388542e-05,0.15106,0.000458,-0.999322,0.99965273,1.5029e-05

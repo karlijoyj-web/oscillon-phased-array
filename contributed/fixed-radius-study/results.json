@@ -1,0 +1,284 @@
+{
+  "square_reproduction_relative_error": {
+    "coarse": {
+      "disk_torque": 8.77788048914141e-08,
+      "harmonic_power": 1.4825296575926572e-05,
+      "harmonic_torque": 1.734733074965078e-07
+    },
+    "fine": {
+      "disk_torque": -1.7005030872319082e-07,
+      "harmonic_power": -2.1588492664981196e-05,
+      "harmonic_torque": -1.68819327406311e-08
+    }
+  },
+  "predictions": {
+    "coarse": {
+      "disk_sign_sequence": [
+        1,
+        -1,
+        1
+      ],
+      "harmonic_sign_sequence": [
+        1,
+        -1,
+        1
+      ],
+      "strong_recoils_above_40_percent": true,
+      "weak_recoil_below_half": true,
+      "held_harmonic_power_within_5_percent": true
+    },
+    "fine": {
+      "disk_sign_sequence": [
+        1,
+        -1,
+        1
+      ],
+      "harmonic_sign_sequence": [
+        1,
+        -1,
+        1
+      ],
+      "strong_recoils_above_40_percent": true,
+      "weak_recoil_below_half": true,
+      "held_harmonic_power_within_5_percent": true
+    }
+  },
+  "cases": [
+    {
+      "grid": "coarse",
+      "slide": 0,
+      "rotation": 0,
+      "width": 25.3,
+      "height": 25.3,
+      "radius": 17.889801564019653,
+      "disk_torque": 1.919196168464731e-05,
+      "harmonic_torque": 2.1042533650317274e-05,
+      "broadband_torque": 1.859572e-05,
+      "harmonic_power": 1.379420450014097e-05,
+      "fraction_outside_square_mode_family": 0.00035433377808936266,
+      "endpoint_corner_drift": 0.0033,
+      "outward_power": {
+        "hann_400_600": 3.5533268711317696e-05,
+        "simple_400_600": 3.123256874543226e-05,
+        "hann_400_500": 3.787897889653483e-05,
+        "hann_500_600": 2.992010701123731e-05
+      },
+      "ideal_torque_relative_to_square": 1.0,
+      "harmonic_torque_relative_to_square": 1.0,
+      "harmonic_power_change_pct": 0.0,
+      "outward_power_change_pct": {
+        "hann_400_600": 0.0,
+        "simple_400_600": 0.0,
+        "hann_400_500": 0.0,
+        "hann_500_600": 0.0
+      }
+    },
+    {
+      "grid": "fine",
+      "slide": 0,
+      "rotation": 0,
+      "width": 25.3,
+      "height": 25.3,
+      "radius": 17.889801564019653,
+      "disk_torque": 2.129586637863073e-05,
+      "harmonic_torque": 2.3571449602068366e-05,
+      "broadband_torque": 2.095332e-05,
+      "harmonic_power": 1.3728703611584203e-05,
+      "fraction_outside_square_mode_family": 0.0003356011722177791,
+      "endpoint_corner_drift": 0.0032,
+      "outward_power": {
+        "hann_400_600": 3.5480483201855175e-05,
+        "simple_400_600": 3.121367890469063e-05,
+        "hann_400_500": 3.787814682991467e-05,
+        "hann_500_600": 2.9749736701284536e-05
+      },
+      "ideal_torque_relative_to_square": 1.0,
+      "harmonic_torque_relative_to_square": 1.0,
+      "harmonic_power_change_pct": 0.0,
+      "outward_power_change_pct": {
+        "hann_400_600": 0.0,
+        "simple_400_600": 0.0,
+        "hann_400_500": 0.0,
+        "hann_500_600": 0.0
+      }
+    },
+    {
+      "grid": "coarse",
+      "slide": 1.5,
+      "rotation": 0,
+      "width": 24.629053529692406,
+      "height": 25.953607114070792,
+      "radius": 17.889801564019653,
+      "disk_torque": -2.4654963100778014e-05,
+      "harmonic_torque": -2.13528081863348e-05,
+      "broadband_torque": -2.320125e-05,
+      "harmonic_power": 1.3803547778163545e-05,
+      "fraction_outside_square_mode_family": 0.7649657850939181,
+      "endpoint_corner_drift": 0.0045,
+      "outward_power": {
+        "hann_400_600": 3.4849338759180285e-05,
+        "simple_400_600": 3.063124214321174e-05,
+        "hann_400_500": 3.772058703136422e-05,
+        "hann_500_600": 2.8856713514871833e-05
+      },
+      "ideal_torque_relative_to_square": -1.006278502581809,
+      "harmonic_torque_relative_to_square": -1.014745112978011,
+      "harmonic_power_change_pct": 0.06773335876295583,
+      "outward_power_change_pct": {
+        "hann_400_600": -1.924759463290171,
+        "simple_400_600": -1.9253190703645506,
+        "hann_400_500": -0.41815241536276027,
+        "hann_500_600": -3.554109936726124
+      }
+    },
+    {
+      "grid": "fine",
+      "slide": 1.5,
+      "rotation": 0,
+      "width": 24.629053529692406,
+      "height": 25.953607114070792,
+      "radius": 17.889801564019653,
+      "disk_torque": -2.59346229802386e-05,
+      "harmonic_torque": -2.2983745029572236e-05,
+      "broadband_torque": -2.496427e-05,
+      "harmonic_power": 1.3719453802329792e-05,
+      "fraction_outside_square_mode_family": 0.7674409755521239,
+      "endpoint_corner_drift": 0.0045,
+      "outward_power": {
+        "hann_400_600": 3.4778775781824094e-05,
+        "simple_400_600": 3.0592727129750645e-05,
+        "hann_400_500": 3.7703545873543905e-05,
+        "hann_500_600": 2.867059958441784e-05
+      },
+      "ideal_torque_relative_to_square": -0.961279672858753,
+      "harmonic_torque_relative_to_square": -0.9750671009879444,
+      "harmonic_power_change_pct": -0.0673756934092884,
+      "outward_power_change_pct": {
+        "hann_400_600": -1.9777279132274894,
+        "simple_400_600": -1.9893578608148998,
+        "hann_400_500": -0.46095432586704677,
+        "hann_500_600": -3.6273837570471756
+      }
+    },
+    {
+      "grid": "coarse",
+      "slide": 3,
+      "rotation": 0,
+      "width": 23.94122753634424,
+      "height": 26.589426922237198,
+      "radius": 17.889801564019653,
+      "disk_torque": 2.090939642629668e-05,
+      "harmonic_torque": 2.225595093138604e-05,
+      "broadband_torque": 2.02221e-05,
+      "harmonic_power": 1.3904674351153539e-05,
+      "fraction_outside_square_mode_family": 0.5743756903569942,
+      "endpoint_corner_drift": 0.0058,
+      "outward_power": {
+        "hann_400_600": 3.3729959075062086e-05,
+        "simple_400_600": 3.0041334163815206e-05,
+        "hann_400_500": 3.707139474019508e-05,
+        "hann_500_600": 2.8765062394070985e-05
+      },
+      "ideal_torque_relative_to_square": 1.0137362672017944,
+      "harmonic_torque_relative_to_square": 1.0576649799512365,
+      "harmonic_power_change_pct": 0.8008424915799894,
+      "outward_power_change_pct": {
+        "hann_400_600": -5.074989444135314,
+        "simple_400_600": -3.8140781545266678,
+        "hann_400_500": -2.132011421283664,
+        "hann_500_600": -3.86042943206224
+      }
+    },
+    {
+      "grid": "fine",
+      "slide": 3,
+      "rotation": 0,
+      "width": 23.94122753634424,
+      "height": 26.589426922237198,
+      "radius": 17.889801564019653,
+      "disk_torque": 1.933799467090249e-05,
+      "harmonic_torque": 2.1175800745022548e-05,
+      "broadband_torque": 1.903404e-05,
+      "harmonic_power": 1.3704859349824249e-05,
+      "fraction_outside_square_mode_family": 0.5695460284028889,
+      "endpoint_corner_drift": 0.0058,
+      "outward_power": {
+        "hann_400_600": 3.354321495427624e-05,
+        "simple_400_600": 2.9890825673015795e-05,
+        "hann_400_500": 3.694873290276459e-05,
+        "hann_500_600": 2.8473206336070964e-05
+      },
+      "ideal_torque_relative_to_square": 0.8352686269153358,
+      "harmonic_torque_relative_to_square": 0.8983665028036458,
+      "harmonic_power_change_pct": -0.17368181610267763,
+      "outward_power_change_pct": {
+        "hann_400_600": -5.460095446156831,
+        "simple_400_600": -4.238056128257428,
+        "hann_400_500": -2.4536942932383843,
+        "hann_500_600": -4.290896346516082
+      }
+    },
+    {
+      "grid": "coarse",
+      "slide": 0.75,
+      "rotation": 0,
+      "width": 24.96666571966736,
+      "height": 25.62899925557739,
+      "radius": 17.889801564019653,
+      "disk_torque": -2.8727525228734428e-06,
+      "harmonic_torque": -2.5958665430494043e-07,
+      "broadband_torque": -2.417105e-06,
+      "harmonic_power": 1.3866925862502897e-05,
+      "fraction_outside_square_mode_family": 0.5973463398709645,
+      "endpoint_corner_drift": 0.0038,
+      "ideal_torque_relative_to_square": -0.021628960659213263,
+      "harmonic_torque_relative_to_square": -0.012336283197580936,
+      "harmonic_power_change_pct": 0.5271877936939617
+    },
+    {
+      "grid": "fine",
+      "slide": 0.75,
+      "rotation": 0,
+      "width": 24.96666571966736,
+      "height": 25.62899925557739,
+      "radius": 17.889801564019653,
+      "disk_torque": -3.3927216998962635e-06,
+      "harmonic_torque": -7.466589331462157e-07,
+      "broadband_torque": -3.034447e-06,
+      "harmonic_power": 1.3806755084564512e-05,
+      "fraction_outside_square_mode_family": 0.591465436556396,
+      "endpoint_corner_drift": 0.0038,
+      "ideal_torque_relative_to_square": -0.030678378183117472,
+      "harmonic_torque_relative_to_square": -0.031676411326043236,
+      "harmonic_power_change_pct": 0.5685276278704743
+    },
+    {
+      "grid": "fine",
+      "slide": 0,
+      "rotation": 45,
+      "width": 25.3,
+      "height": 25.3,
+      "radius": 17.889801564019653,
+      "disk_torque": 1.9660461520228215e-05,
+      "harmonic_torque": 2.1984176261503994e-05,
+      "broadband_torque": 1.938541e-05,
+      "harmonic_power": 1.380956072250824e-05,
+      "fraction_outside_square_mode_family": 0.00033594795108103507,
+      "endpoint_corner_drift": 0.0032
+    },
+    {
+      "grid": "fine",
+      "slide": 1.5,
+      "rotation": 45,
+      "width": 24.629053529692406,
+      "height": 25.953607114070792,
+      "radius": 17.889801564019653,
+      "disk_torque": -2.4285887092997938e-05,
+      "harmonic_torque": -2.1337325075309284e-05,
+      "broadband_torque": -2.333464e-05,
+      "harmonic_power": 1.3810174705729369e-05,
+      "fraction_outside_square_mode_family": 0.7635516857845465,
+      "endpoint_corner_drift": 0.0045
+    }
+  ]
+}

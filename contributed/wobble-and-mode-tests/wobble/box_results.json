@@ -1,0 +1,464 @@
+[
+  {
+    "box": 92,
+    "grid": "coarse",
+    "w0": 1.702084,
+    "third_harmonic_recoil": -6.96071e-06,
+    "disk_400_600": -1.382925575663901e-05,
+    "windows": [
+      {
+        "start": 400,
+        "end": 600,
+        "period": 58.4558448420527,
+        "slow_peak_interior": true,
+        "slow_amplitude": 6.211107520892065e-05,
+        "low_mode_ratio_to_total": {
+          "1": 0.451793167379239,
+          "3": 0.4327373966982297,
+          "5": 0.30834964183527047,
+          "7": 0.21268956339338757
+        },
+        "low_modes_complex_relative_error": 0.001238784641975936,
+        "dipole_secondary_omega": 1.8079033851060993,
+        "dipole_peak_interior": true,
+        "dipole_beat_period": 59.37650555122559
+      },
+      {
+        "start": 400,
+        "end": 800,
+        "period": 60.264964637192364,
+        "slow_peak_interior": true,
+        "slow_amplitude": 5.8865331996808666e-05,
+        "low_mode_ratio_to_total": {
+          "1": 0.4269365403595686,
+          "3": 0.533189841728258,
+          "5": 0.2790727472717556,
+          "7": 0.12795607852698665
+        },
+        "low_modes_complex_relative_error": 0.00332754784821021,
+        "dipole_secondary_omega": 1.8068667745469118,
+        "dipole_peak_interior": true,
+        "dipole_beat_period": 59.963914244001685
+      },
+      {
+        "start": 800,
+        "end": 1200,
+        "period": 56.522736500072625,
+        "slow_peak_interior": true,
+        "slow_amplitude": 2.982328343377874e-05,
+        "low_mode_ratio_to_total": {
+          "1": 0.027888601943392603,
+          "3": 0.4952343500175568,
+          "5": 0.738043186381858,
+          "7": 0.188004285864586
+        },
+        "low_modes_complex_relative_error": 0.0033097279008322536,
+        "dipole_secondary_omega": 1.8000305807845571,
+        "dipole_peak_interior": false,
+        "dipole_beat_period": 64.14910308099523
+      },
+      {
+        "start": 400,
+        "end": 1200,
+        "period": 58.47997084857772,
+        "slow_peak_interior": true,
+        "slow_amplitude": 5.489494992107012e-05,
+        "low_mode_ratio_to_total": {
+          "1": 0.24175837440453543,
+          "3": 0.4872851357443339,
+          "5": 0.3191288433128464,
+          "7": 0.02876208956973657
+        },
+        "low_modes_complex_relative_error": 0.005223421345499278,
+        "dipole_secondary_omega": 1.8050439332141013,
+        "dipole_peak_interior": true,
+        "dipole_beat_period": 61.02553790622549
+      }
+    ]
+  },
+  {
+    "box": 92,
+    "grid": "fine",
+    "w0": 1.701893,
+    "third_harmonic_recoil": -2.273598e-05,
+    "disk_400_600": -2.9649885792686732e-05,
+    "windows": [
+      {
+        "start": 400,
+        "end": 600,
+        "period": 58.47315052851658,
+        "slow_peak_interior": true,
+        "slow_amplitude": 6.204202262398562e-05,
+        "low_mode_ratio_to_total": {
+          "1": 0.4517426351863765,
+          "3": 0.43291703712788965,
+          "5": 0.3079368544912457,
+          "7": 0.21187951360460433
+        },
+        "low_modes_complex_relative_error": 0.0008887504886537117,
+        "dipole_secondary_omega": 1.8076661708581816,
+        "dipole_peak_interior": true,
+        "dipole_beat_period": 59.40244824090556
+      },
+      {
+        "start": 400,
+        "end": 800,
+        "period": 60.29130578931745,
+        "slow_peak_interior": true,
+        "slow_amplitude": 5.879340383599292e-05,
+        "low_mode_ratio_to_total": {
+          "1": 0.42720149980981276,
+          "3": 0.533071277004842,
+          "5": 0.2790589302273461,
+          "7": 0.12771989187669505
+        },
+        "low_modes_complex_relative_error": 0.002996312915705329,
+        "dipole_secondary_omega": 1.8066274383439889,
+        "dipole_peak_interior": true,
+        "dipole_beat_period": 59.99158831160343
+      },
+      {
+        "start": 800,
+        "end": 1200,
+        "period": 56.5411773790634,
+        "slow_peak_interior": true,
+        "slow_amplitude": 2.979102792462882e-05,
+        "low_mode_ratio_to_total": {
+          "1": 0.02838506657817706,
+          "3": 0.4957725640164294,
+          "5": 0.7378852316738599,
+          "7": 0.18809631049060577
+        },
+        "low_modes_complex_relative_error": 0.004970521335885377,
+        "dipole_secondary_omega": 1.8000305807845571,
+        "dipole_peak_interior": false,
+        "dipole_beat_period": 64.02425306339231
+      },
+      {
+        "start": 400,
+        "end": 1200,
+        "period": 58.51088518970472,
+        "slow_peak_interior": true,
+        "slow_amplitude": 5.4788651403629054e-05,
+        "low_mode_ratio_to_total": {
+          "1": 0.24233896964802165,
+          "3": 0.4880397973321988,
+          "5": 0.31922749785833043,
+          "7": 0.028719879951405732
+        },
+        "low_modes_complex_relative_error": 0.005907017595567987,
+        "dipole_secondary_omega": 1.8048104663716,
+        "dipole_peak_interior": true,
+        "dipole_beat_period": 61.0507188788844
+      }
+    ]
+  },
+  {
+    "box": 116,
+    "grid": "coarse",
+    "w0": 1.702084,
+    "third_harmonic_recoil": -5.150927e-06,
+    "disk_400_600": -1.63957571032054e-05,
+    "windows": [
+      {
+        "start": 400,
+        "end": 600,
+        "period": 58.761824635782936,
+        "slow_peak_interior": true,
+        "slow_amplitude": 2.3785952564925783e-05,
+        "low_mode_ratio_to_total": {
+          "1": 0.8859807969220579,
+          "3": 0.10052423201344438,
+          "5": 0.26492181533278975,
+          "7": 0.3980822213521422
+        },
+        "low_modes_complex_relative_error": 0.01182014605208574,
+        "dipole_secondary_omega": 1.8059437844635242,
+        "dipole_peak_interior": true,
+        "dipole_beat_period": 60.49680672489986
+      },
+      {
+        "start": 400,
+        "end": 800,
+        "period": 63.69563965531275,
+        "slow_peak_interior": true,
+        "slow_amplitude": 1.8485677690425858e-05,
+        "low_mode_ratio_to_total": {
+          "1": 0.8752458406845558,
+          "3": 0.23496583113986877,
+          "5": 0.2858182381741347,
+          "7": 0.0994770331744988
+        },
+        "low_modes_complex_relative_error": 0.0033212927978272105,
+        "dipole_secondary_omega": 1.8027115147986148,
+        "dipole_peak_interior": true,
+        "dipole_beat_period": 62.44003262680272
+      },
+      {
+        "start": 800,
+        "end": 1200,
+        "period": 58.26689934385164,
+        "slow_peak_interior": true,
+        "slow_amplitude": 4.378671258808637e-05,
+        "low_mode_ratio_to_total": {
+          "1": 0.29174736664618406,
+          "3": 0.43734854603732704,
+          "5": 0.2580900069269674,
+          "7": 0.1088376460733649
+        },
+        "low_modes_complex_relative_error": 0.005215097672012584,
+        "dipole_secondary_omega": 1.8048387736781235,
+        "dipole_peak_interior": true,
+        "dipole_beat_period": 61.14738111205895
+      },
+      {
+        "start": 400,
+        "end": 1200,
+        "period": 62.74395118880175,
+        "slow_peak_interior": true,
+        "slow_amplitude": 2.1614515896449187e-05,
+        "low_mode_ratio_to_total": {
+          "1": 0.6013543360546436,
+          "3": 0.3389802085560832,
+          "5": 0.2718151844291089,
+          "7": 0.018284871572994094
+        },
+        "low_modes_complex_relative_error": 0.001199302137681364,
+        "dipole_secondary_omega": 1.8009200273523482,
+        "dipole_peak_interior": true,
+        "dipole_beat_period": 63.571811570088364
+      }
+    ]
+  },
+  {
+    "box": 116,
+    "grid": "fine",
+    "w0": 1.701893,
+    "third_harmonic_recoil": -2.210904e-05,
+    "disk_400_600": -3.3238506284180496e-05,
+    "windows": [
+      {
+        "start": 400,
+        "end": 600,
+        "period": 58.75256427686514,
+        "slow_peak_interior": true,
+        "slow_amplitude": 2.3760867892840294e-05,
+        "low_mode_ratio_to_total": {
+          "1": 0.8854532063021424,
+          "3": 0.0991164023005959,
+          "5": 0.2645940332966491,
+          "7": 0.3963821446881156
+        },
+        "low_modes_complex_relative_error": 0.011217547629828557,
+        "dipole_secondary_omega": 1.8057007682421482,
+        "dipole_peak_interior": true,
+        "dipole_beat_period": 60.52712059586002
+      },
+      {
+        "start": 400,
+        "end": 800,
+        "period": 63.738359008848526,
+        "slow_peak_interior": true,
+        "slow_amplitude": 1.8419988311203808e-05,
+        "low_mode_ratio_to_total": {
+          "1": 0.8772395496247964,
+          "3": 0.23500098312553144,
+          "5": 0.2864299576756609,
+          "7": 0.09920432316723556
+        },
+        "low_modes_complex_relative_error": 0.004131360451502484,
+        "dipole_secondary_omega": 1.8024751280630074,
+        "dipole_peak_interior": true,
+        "dipole_beat_period": 62.46820810197649
+      },
+      {
+        "start": 800,
+        "end": 1200,
+        "period": 58.29810325889705,
+        "slow_peak_interior": true,
+        "slow_amplitude": 4.3695505960391654e-05,
+        "low_mode_ratio_to_total": {
+          "1": 0.29224103281750696,
+          "3": 0.4380521638143513,
+          "5": 0.25860343457462837,
+          "7": 0.10863238268306023
+        },
+        "low_modes_complex_relative_error": 0.005992353425124455,
+        "dipole_secondary_omega": 1.8045985758581697,
+        "dipole_peak_interior": true,
+        "dipole_beat_period": 61.17667180851306
+      },
+      {
+        "start": 400,
+        "end": 1200,
+        "period": 62.772174829915855,
+        "slow_peak_interior": true,
+        "slow_amplitude": 2.158597099988908e-05,
+        "low_mode_ratio_to_total": {
+          "1": 0.6018357280624484,
+          "3": 0.3391576272839232,
+          "5": 0.27190876513631945,
+          "7": 0.01826035921369102
+        },
+        "low_modes_complex_relative_error": 0.0010093620727759688,
+        "dipole_secondary_omega": 1.8006825576165573,
+        "dipole_peak_interior": true,
+        "dipole_beat_period": 63.60171518904061
+      }
+    ]
+  },
+  {
+    "box": 140,
+    "grid": "coarse",
+    "w0": 1.702084,
+    "third_harmonic_recoil": -4.969386e-06,
+    "disk_400_600": -1.837073166779046e-05,
+    "windows": [
+      {
+        "start": 400,
+        "end": 600,
+        "period": 60.56852610067168,
+        "slow_peak_interior": true,
+        "slow_amplitude": 3.563694067099636e-05,
+        "low_mode_ratio_to_total": {
+          "1": 0.6556897421571934,
+          "3": 0.37654316866434207,
+          "5": 0.3169539098516183,
+          "7": 0.2040747085778222
+        },
+        "low_modes_complex_relative_error": 0.015544225134543331,
+        "dipole_secondary_omega": 1.8069864890722052,
+        "dipole_peak_interior": true,
+        "dipole_beat_period": 59.89548353666631
+      },
+      {
+        "start": 400,
+        "end": 800,
+        "period": 60.8164922926862,
+        "slow_peak_interior": true,
+        "slow_amplitude": 3.532835882785136e-05,
+        "low_mode_ratio_to_total": {
+          "1": 0.5679303616689835,
+          "3": 0.4592459017454815,
+          "5": 0.306388755137304,
+          "7": 0.06843019718507094
+        },
+        "low_modes_complex_relative_error": 0.002551111216091092,
+        "dipole_secondary_omega": 1.8067919580188485,
+        "dipole_peak_interior": true,
+        "dipole_beat_period": 60.00676000241113
+      },
+      {
+        "start": 800,
+        "end": 1200,
+        "period": 60.65613214695445,
+        "slow_peak_interior": true,
+        "slow_amplitude": 2.1157468868375854e-05,
+        "low_mode_ratio_to_total": {
+          "1": 0.2992773671293676,
+          "3": 0.37514784538567136,
+          "5": 0.5925065475870058,
+          "7": 0.14107082493507098
+        },
+        "low_modes_complex_relative_error": 0.004055180914721853,
+        "dipole_secondary_omega": 1.807516179176479,
+        "dipole_peak_interior": true,
+        "dipole_beat_period": 59.594569288588694
+      },
+      {
+        "start": 400,
+        "end": 1200,
+        "period": 58.83727032688768,
+        "slow_peak_interior": true,
+        "slow_amplitude": 3.163516875308542e-05,
+        "low_mode_ratio_to_total": {
+          "1": 0.34173247267605983,
+          "3": 0.40905294312616575,
+          "5": 0.39505143514618024,
+          "7": 0.025218068198202485
+        },
+        "low_modes_complex_relative_error": 0.0033696308068338803,
+        "dipole_secondary_omega": 1.807678612394465,
+        "dipole_peak_interior": true,
+        "dipole_beat_period": 59.502896641239325
+      }
+    ]
+  },
+  {
+    "box": 140,
+    "grid": "fine",
+    "w0": 1.701893,
+    "third_harmonic_recoil": -2.291131e-05,
+    "disk_400_600": -3.6340307031898354e-05,
+    "windows": [
+      {
+        "start": 400,
+        "end": 600,
+        "period": 60.58515142429228,
+        "slow_peak_interior": true,
+        "slow_amplitude": 3.558668178558044e-05,
+        "low_mode_ratio_to_total": {
+          "1": 0.6553520298993271,
+          "3": 0.3769401076186113,
+          "5": 0.3174121706527164,
+          "7": 0.20320251975651077
+        },
+        "low_modes_complex_relative_error": 0.015421069908919461,
+        "dipole_secondary_omega": 1.8067459159683574,
+        "dipole_peak_interior": true,
+        "dipole_beat_period": 59.92380134736296
+      },
+      {
+        "start": 400,
+        "end": 800,
+        "period": 60.84713805061869,
+        "slow_peak_interior": true,
+        "slow_amplitude": 3.525311550201098e-05,
+        "low_mode_ratio_to_total": {
+          "1": 0.5686253832717588,
+          "3": 0.45924544093713093,
+          "5": 0.3064174800720338,
+          "7": 0.06813079540075237
+        },
+        "low_modes_complex_relative_error": 0.0021337245160670715,
+        "dipole_secondary_omega": 1.8065478555529841,
+        "dipole_peak_interior": true,
+        "dipole_beat_period": 60.03720777196594
+      },
+      {
+        "start": 800,
+        "end": 1200,
+        "period": 60.67760207737058,
+        "slow_peak_interior": true,
+        "slow_amplitude": 2.1142154174701948e-05,
+        "low_mode_ratio_to_total": {
+          "1": 0.29920287521557026,
+          "3": 0.3747243935950364,
+          "5": 0.5919748910844516,
+          "7": 0.14056452076529968
+        },
+        "low_modes_complex_relative_error": 0.0047449574426396005,
+        "dipole_secondary_omega": 1.8072888149980952,
+        "dipole_peak_interior": true,
+        "dipole_beat_period": 59.61513089768455
+      },
+      {
+        "start": 400,
+        "end": 1200,
+        "period": 58.865597545065114,
+        "slow_peak_interior": true,
+        "slow_amplitude": 3.1588448431958365e-05,
+        "low_mode_ratio_to_total": {
+          "1": 0.34209098231934654,
+          "3": 0.40935685797941695,
+          "5": 0.39472960100957855,
+          "7": 0.025168146810370325
+        },
+        "low_modes_complex_relative_error": 0.003428661094395645,
+        "dipole_secondary_omega": 1.807433218290058,
+        "dipole_peak_interior": true,
+        "dipole_beat_period": 59.533563687649384
+      }
+    ]
+  }
+]

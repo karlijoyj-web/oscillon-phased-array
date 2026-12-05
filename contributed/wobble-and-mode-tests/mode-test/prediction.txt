@@ -1,0 +1,22 @@
+1 December 2026. Separate prediction for a fresh geometry in the previously
+tested quarter-cycle array. Only the original square spectrum was used to
+choose the target angular mode. Its largest absolute angular-momentum flux on
+the fine grid belongs to m=-81. The next largest is m=+83.
+
+With neighboring corners shifted alternately by an angle e and all four sources
+at the same radius, the complex amplitude in any square-allowed azimuthal
+mode m is multiplied by cos(m e). Its originally forbidden mirror partner gains
+an amplitude proportional to sin(m e). This follows by summing four shifted
+phase factors exp(-i m theta). For an ideal isotropic source, ±m therefore
+divide their pair power in the proportions cos²(m e) and sin²(m e). The wave
+with |m|=81 winds through 81 phase cycles in one trip around the detector.
+
+Place the oscillons 90/81 = 1.111111... degrees away from the square positions
+in alternating directions. Predict at least 95% of the |81| pair power in the
+opposite mode (+81) on both grids, while the sum of both powers stays within
+10% of the square value. The adjacent |83| pair is a second unadjusted
+prediction, at least 95% in its opposite mode (-83). Check the intermediate
+45/81 degree shift, where |81| should split between 40% and 60% in each
+direction, on both grids. Angular mode fractions here are based on outward
+energy flux in each mode at three times the pulse frequency, not the array's
+whole-beam handedness. The ideal rotation/mode-selection physics is known.

@@ -1,0 +1,26 @@
+In-phase recoil test, 1 December 2026. Recorded before evolving these arrays.
+
+Four identical relaxed oscillons start with exactly the same field and velocity
+profiles. The centers form two diameters of lengths 28 and 43 in the plane.
+The angle between the diameters is +80°, -80° (a reflection), or 90°
+(an arrangement with a reflection axis). No initial twist is prescribed.
+The arrangement at 80° has half-turn symmetry and lacks a line of reflection.
+The initial cutoff radius for each blob is 0.46 x 25.30; even the closest
+centers are separated by more than twice this radius. Each evolution is free.
+
+Four equal independent point emitters predict zero net angular momentum. Their
+far field is proportional to 2 cos(k n.r1) + 2 cos(k n.r2), real for every
+unit direction n. A signal beyond this model must reverse on reflection, while
+the 90° case should be zero to the numerical floor. I have not predicted the
+sign of the 80° case. A mirror reversal alone can also come from discretization.
+
+Primary readouts are third-harmonic radiation recoil from the signed angular
+spectrum and the independently measured change of angular momentum inside R=32
+from T=400 through 600. Report their signs, magnitudes and the normalized signed
+fraction of angular-momentum flux. A candidate requires the same nonzero sign
+on both original grids, more than 0.1% imbalance in the third harmonic, and
+at least ten times the size of the 90° null. Test orientation by rotating the
+array 23° relative to the grid, including the symmetric null in that orientation.
+Move the absorbing boundary out by 12 units and evaluate at both R=32 and R=38
+on the finer grid. Agreement across these tests matters more than a signal in
+one box. Report disagreements between observables and failed controls explicitly.

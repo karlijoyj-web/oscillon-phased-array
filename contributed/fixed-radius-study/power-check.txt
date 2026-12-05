@@ -1,0 +1,3 @@
+Follow-up after the 1.5-degree sign reversal on both grids, 1 December 2026
+
+The preselected power observable is the third-harmonic power. To see how the rest of the signal affects that conclusion, measure the time-resolved radial energy flux on the same 32-unit circle in six repeat runs, the square and the 1.5- and 3-degree shapes on both meshes. Use the simulated velocity and radial gradient to integrate -u_t*u_r around the ring every 0.20 units from 400 to 600. Compare its Hann-weighted average across this full window, its simple full-window average and the Hann averages of both 100-unit halves. This is a post hoc check. Raw endpoint differences in the stored near field can affect the simple average.

@@ -1,0 +1,36 @@
+{
+  "case": [
+    "fine",
+    90,
+    23,
+    92,
+    32
+  ],
+  "row": {
+    "tag": "ROW",
+    "d": 25.3,
+    "dx": 0.16,
+    "dt": 0.025,
+    "mode": "instep",
+    "N": 575.0,
+    "w0_live": 1.701892,
+    "T0_live": 3.691882,
+    "k3_cont": 4.777858,
+    "E0_bub": 259.730786,
+    "E1_bub": 259.6892,
+    "drift_c0": 0.0172,
+    "tau_early": 9.038877e-08,
+    "negPhi_early": 9.018911e-08,
+    "tau_late_ols": 2.063621e-07,
+    "tau_late_net": 1.911329e-07,
+    "negPhi_late": 2.052362e-07,
+    "negSumPhi_m": 2.470447e-07,
+    "recoil_pos_m": -6.457714e-05,
+    "recoil_neg_m": 6.482419e-05,
+    "net_hand": 0.00191,
+    "m1_L_share": 0.0,
+    "m1_asym": 0.004304,
+    "c4_frac": 0.58369881,
+    "P_E_tot": 1.2102e-05
+  }
+}

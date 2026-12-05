@@ -1,0 +1,32 @@
+{
+  "grid": "fine",
+  "slide": 1.5,
+  "rotation": 45,
+  "row": {
+    "tag": "ROW",
+    "d": 25.3,
+    "dx": 0.16,
+    "dt": 0.025,
+    "mode": "chiral",
+    "N": 575.0,
+    "w0_live": 1.701895,
+    "T0_live": 3.691877,
+    "k3_cont": 4.777866,
+    "E0_bub": 259.731096,
+    "E1_bub": 259.6568,
+    "drift_c0": 0.0045,
+    "tau_early": -1.274846e-05,
+    "negPhi_early": -5.500386e-06,
+    "tau_late_ols": -2.856726e-05,
+    "tau_late_net": -2.428589e-05,
+    "negPhi_late": -2.333464e-05,
+    "negSumPhi_m": -2.133733e-05,
+    "recoil_pos_m": -8.669604e-05,
+    "recoil_neg_m": 6.535872e-05,
+    "net_hand": 0.14033,
+    "m1_L_share": 2e-05,
+    "m1_asym": -0.995327,
+    "c4_frac": 0.23644831,
+    "P_E_tot": 1.381e-05
+  }
+}
